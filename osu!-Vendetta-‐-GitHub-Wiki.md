@@ -1,4 +1,4 @@
-Certainly! I'll add a table of contents at the beginning of the document. Here's the updated version with a table of contents:
+
 
 # osu! Vendetta
 
