@@ -1,6 +1,6 @@
 ## Dataset Curation
 
-The dataset we use to Train our AI model has ~650k replays if without this huge number of replays the AI model might not be able to efficiently learn pattern present within different types of cheats. To curate a dataset this large a couple different replay sources where used.
+The dataset we use to Train our AI model has ~650k replays if without this huge number of replays the AI model might not be able to efficiently learn pattern present within different types of cheats. To curate a dataset this large a couple different replay sources were used.
 
 * Community provided replays (submitted on osu!vendetta discord)
 * kaggle osu! replay dataset
